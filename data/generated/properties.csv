@@ -1,0 +1,21 @@
+property_id,property_name,city,locality,property_type,total_units,build_year
+1,Kumar Residency,Pune,Loyal Path,Residential,20,2008
+2,Hora Residency,Mumbai,Krishna Street,Commercial,20,2004
+3,Arya Residency,Pune,Baral Path,Residential,50,2017
+4,Seshadri Residency,Pune,Bassi Path,Residential,50,2013
+5,Nadkarni Residency,Pune,Wagle Marg,Residential,20,2002
+6,Khatri Residency,Mumbai,Mander Street,Residential,20,2016
+7,Zacharia Residency,Chennai,Chad Chowk,Residential,20,2017
+8,Bhardwaj Residency,Mumbai,Chakrabarti Circle,Commercial,50,2020
+9,Lall Residency,Chennai,Lata Chowk,Residential,30,2007
+10,Krish Residency,Hyderabad,Bhagat Ganj,Residential,50,2008
+11,Pathak Residency,Pune,Dewan Chowk,Residential,20,2013
+12,Pal Residency,Bangalore,Chahal Path,Commercial,30,2004
+13,Tank Residency,Mumbai,Agate Nagar,Commercial,30,2003
+14,Badami Residency,Pune,Bera Street,Residential,30,2003
+15,Pradhan Residency,Bangalore,Kala Ganj,Residential,30,2019
+16,Kunda Residency,Bangalore,Chakrabarti Road,Residential,20,2014
+17,Baral Residency,Chennai,Oommen Chowk,Residential,20,2012
+18,Bobal Residency,Pune,Basu Path,Residential,50,2009
+19,Bakshi Residency,Chennai,Sahota Path,Residential,30,2018
+20,Thakkar Residency,Mumbai,Sachar,Residential,50,2002

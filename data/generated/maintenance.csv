@@ -1,0 +1,568 @@
+ticket_id,unit_id,category,raised_date,resolved_date,cost,status,priority
+1,1,Painting,2026-07-20,2026-07-29,700.0,Closed,High
+1,1,Electrical,2026-07-20,,10600.0,Open,Medium
+1,1,AC Repair,2026-07-20,,11900.0,In Progress,Low
+2,2,Plumbing,2026-07-20,2026-07-21,1200.0,Closed,Medium
+5,5,Painting,2026-07-20,,14600.0,In Progress,Medium
+5,5,Painting,2026-07-20,2026-07-24,13300.0,Closed,Medium
+6,6,Carpentry,2026-07-20,2026-07-25,5900.0,Closed,Medium
+7,7,Carpentry,2026-07-20,2026-07-22,9900.0,Closed,Low
+8,8,Electrical,2026-07-20,,2900.0,Open,High
+10,10,Plumbing,2026-07-20,2026-07-25,4800.0,Closed,Medium
+11,11,AC Repair,2026-07-20,2026-07-29,14300.0,Closed,High
+12,12,AC Repair,2026-07-20,2026-07-26,3000.0,Closed,Medium
+13,13,Electrical,2026-07-20,2026-07-25,11100.0,Closed,Low
+13,13,Plumbing,2026-07-20,2026-07-24,5400.0,Closed,Low
+14,14,Painting,2026-07-20,2026-07-29,10700.0,Closed,Medium
+16,16,Electrical,2026-07-20,2026-07-29,9300.0,Closed,Medium
+17,17,Electrical,2026-07-20,2026-07-31,1300.0,Closed,Medium
+22,22,Electrical,2026-07-20,,14600.0,In Progress,Medium
+22,22,Carpentry,2026-07-20,2026-07-21,11000.0,Closed,Low
+23,23,Carpentry,2026-07-20,2026-07-28,4300.0,Closed,Medium
+23,23,AC Repair,2026-07-20,2026-07-29,3900.0,Closed,High
+24,24,Painting,2026-07-20,2026-07-29,8800.0,Closed,Medium
+24,24,Electrical,2026-07-20,2026-07-29,1300.0,Closed,High
+25,25,Painting,2026-07-20,2026-08-02,1800.0,Closed,Low
+26,26,Carpentry,2026-07-20,2026-07-23,7500.0,Closed,High
+29,29,Plumbing,2026-07-20,2026-07-22,3500.0,Closed,Low
+29,29,AC Repair,2026-07-20,2026-08-01,14700.0,Closed,Medium
+29,29,Plumbing,2026-07-20,2026-07-25,5000.0,Closed,Medium
+33,33,Painting,2026-07-20,2026-07-27,7600.0,Closed,Low
+34,34,AC Repair,2026-07-20,,1800.0,In Progress,Low
+34,34,Painting,2026-07-20,2026-07-21,3200.0,Closed,Medium
+34,34,AC Repair,2026-07-20,2026-08-01,3200.0,Closed,High
+35,35,AC Repair,2026-07-20,,6900.0,In Progress,Medium
+37,37,Electrical,2026-07-20,2026-07-25,12600.0,Closed,Low
+39,39,Plumbing,2026-07-20,2026-07-25,2700.0,Closed,Low
+40,40,Plumbing,2026-07-20,2026-07-23,1700.0,Closed,Medium
+41,41,Carpentry,2026-07-20,2026-07-27,6500.0,Closed,Low
+42,42,Electrical,2026-07-20,2026-07-25,8500.0,Closed,Medium
+43,43,Carpentry,2026-07-20,,6600.0,Open,Low
+44,44,Painting,2026-07-20,2026-07-30,8800.0,Closed,High
+47,47,Painting,2026-07-20,2026-07-24,4800.0,Closed,Medium
+48,48,Plumbing,2026-07-20,2026-07-26,7800.0,Closed,Low
+55,55,Carpentry,2026-07-20,2026-07-23,10300.0,Closed,Low
+57,57,Electrical,2026-07-20,2026-07-22,2200.0,Closed,Medium
+57,57,Electrical,2026-07-20,2026-08-01,14300.0,Closed,High
+58,58,Electrical,2026-07-20,2026-07-31,12200.0,Closed,High
+61,61,Plumbing,2026-07-20,2026-07-26,6600.0,Closed,Low
+62,62,Painting,2026-07-20,2026-07-27,3400.0,Closed,Low
+62,62,Electrical,2026-07-20,2026-07-21,12600.0,Closed,Medium
+64,64,AC Repair,2026-07-20,,13700.0,Open,High
+65,65,Plumbing,2026-07-20,,6100.0,Open,Medium
+66,66,Carpentry,2026-07-20,2026-07-24,5200.0,Closed,Medium
+67,67,Carpentry,2026-07-20,2026-07-21,7100.0,Closed,High
+67,67,Carpentry,2026-07-20,,9000.0,Open,Medium
+69,69,Plumbing,2026-07-20,2026-07-24,6500.0,Closed,High
+69,69,Carpentry,2026-07-20,2026-07-23,9000.0,Closed,High
+69,69,Plumbing,2026-07-20,2026-07-23,8700.0,Closed,High
+73,73,AC Repair,2026-07-20,2026-08-01,13100.0,Closed,Medium
+75,75,Painting,2026-07-20,2026-07-30,4300.0,Closed,Low
+77,77,Painting,2026-07-20,2026-07-29,8800.0,Closed,Medium
+77,77,Plumbing,2026-07-20,,3000.0,Open,Medium
+77,77,Electrical,2026-07-20,,9500.0,Open,Low
+78,78,Painting,2026-07-20,2026-07-23,1100.0,Closed,Medium
+79,79,Electrical,2026-07-20,2026-07-23,1200.0,Closed,Medium
+80,80,AC Repair,2026-07-20,2026-07-23,13500.0,Closed,High
+81,81,AC Repair,2026-07-20,2026-07-28,12400.0,Closed,Medium
+81,81,AC Repair,2026-07-20,2026-07-26,4600.0,Closed,Medium
+82,82,Plumbing,2026-07-20,,14600.0,In Progress,High
+84,84,Electrical,2026-07-20,2026-07-26,4900.0,Closed,Low
+84,84,Painting,2026-07-20,,11700.0,In Progress,Medium
+84,84,AC Repair,2026-07-20,,11100.0,Open,Low
+87,87,Plumbing,2026-07-20,2026-07-25,3200.0,Closed,High
+87,87,Painting,2026-07-20,2026-07-26,11200.0,Closed,Low
+91,91,AC Repair,2026-07-20,,12400.0,In Progress,Low
+92,92,Electrical,2026-07-20,,1500.0,In Progress,Low
+92,92,Carpentry,2026-07-20,2026-07-26,6300.0,Closed,Low
+92,92,Carpentry,2026-07-20,,900.0,Open,High
+95,95,Electrical,2026-07-20,2026-07-28,12600.0,Closed,High
+96,96,Plumbing,2026-07-20,2026-07-26,7100.0,Closed,Medium
+97,97,Electrical,2026-07-20,,4500.0,Open,Medium
+97,97,Carpentry,2026-07-20,2026-07-21,6300.0,Closed,High
+102,102,Plumbing,2026-07-20,,4000.0,In Progress,Medium
+104,104,Carpentry,2026-07-20,,7000.0,In Progress,Medium
+105,105,Carpentry,2026-07-20,2026-07-25,8500.0,Closed,Medium
+106,106,Electrical,2026-07-20,2026-07-28,12600.0,Closed,Medium
+106,106,Plumbing,2026-07-20,,4600.0,Open,Medium
+107,107,Plumbing,2026-07-20,2026-07-21,2900.0,Closed,Low
+108,108,Electrical,2026-07-20,2026-07-27,12900.0,Closed,Low
+108,108,Electrical,2026-07-20,,10300.0,In Progress,Medium
+109,109,Painting,2026-07-20,,7900.0,Open,Low
+110,110,Plumbing,2026-07-20,2026-07-21,7400.0,Closed,High
+110,110,Electrical,2026-07-20,,9200.0,Open,High
+112,112,Electrical,2026-07-20,2026-07-24,4200.0,Closed,Medium
+115,115,AC Repair,2026-07-20,2026-08-02,6600.0,Closed,Medium
+115,115,AC Repair,2026-07-20,2026-08-01,7200.0,Closed,High
+116,116,Painting,2026-07-20,,4900.0,In Progress,Low
+116,116,Carpentry,2026-07-20,2026-07-23,6300.0,Closed,High
+116,116,Plumbing,2026-07-20,,7900.0,Open,Low
+118,118,AC Repair,2026-07-20,2026-08-01,8600.0,Closed,Low
+118,118,Carpentry,2026-07-20,2026-07-26,4600.0,Closed,Low
+120,120,Plumbing,2026-07-20,2026-07-30,7500.0,Closed,Medium
+121,121,AC Repair,2026-07-20,2026-08-01,9800.0,Closed,Medium
+121,121,AC Repair,2026-07-20,2026-07-23,10000.0,Closed,Low
+121,121,AC Repair,2026-07-20,2026-07-29,3200.0,Closed,Low
+122,122,Electrical,2026-07-20,2026-07-30,13500.0,Closed,Low
+123,123,Painting,2026-07-20,2026-07-25,10100.0,Closed,Low
+123,123,Electrical,2026-07-20,2026-07-30,11000.0,Closed,Low
+124,124,Painting,2026-07-20,2026-08-01,15000.0,Closed,Medium
+128,128,Painting,2026-07-20,,6400.0,Open,Low
+130,130,Plumbing,2026-07-20,,9000.0,Open,Low
+130,130,Electrical,2026-07-20,,5500.0,In Progress,Low
+131,131,Electrical,2026-07-20,,10500.0,In Progress,Low
+134,134,Painting,2026-07-20,,13600.0,In Progress,Low
+135,135,AC Repair,2026-07-20,2026-07-31,7900.0,Closed,High
+136,136,Carpentry,2026-07-20,2026-07-21,3100.0,Closed,High
+136,136,Painting,2026-07-20,,2400.0,Open,Medium
+137,137,Carpentry,2026-07-20,,11600.0,In Progress,High
+137,137,AC Repair,2026-07-20,2026-07-29,10000.0,Closed,High
+138,138,AC Repair,2026-07-20,2026-08-01,3700.0,Closed,Medium
+140,140,Painting,2026-07-20,2026-07-24,11900.0,Closed,Medium
+141,141,AC Repair,2026-07-20,2026-07-30,4300.0,Closed,Medium
+144,144,Painting,2026-07-20,,12800.0,Open,Medium
+144,144,Plumbing,2026-07-20,2026-07-26,13100.0,Closed,Low
+144,144,Carpentry,2026-07-20,,14200.0,In Progress,High
+145,145,Painting,2026-07-20,2026-07-25,13400.0,Closed,Low
+146,146,Plumbing,2026-07-20,2026-07-24,13100.0,Closed,Medium
+146,146,Carpentry,2026-07-20,,4800.0,Open,High
+146,146,Electrical,2026-07-20,2026-07-24,2500.0,Closed,High
+147,147,AC Repair,2026-07-20,2026-07-31,6400.0,Closed,Low
+149,149,Painting,2026-07-20,,2600.0,Open,Low
+151,151,Electrical,2026-07-20,,11800.0,Open,Medium
+151,151,AC Repair,2026-07-20,2026-07-31,9600.0,Closed,High
+151,151,AC Repair,2026-07-20,,9700.0,In Progress,High
+153,153,Painting,2026-07-20,2026-07-25,4500.0,Closed,High
+154,154,Carpentry,2026-07-20,2026-07-23,11600.0,Closed,Medium
+155,155,Plumbing,2026-07-20,2026-07-23,2400.0,Closed,Medium
+156,156,Painting,2026-07-20,2026-07-26,6300.0,Closed,Medium
+156,156,Painting,2026-07-20,2026-07-31,600.0,Closed,Low
+159,159,Electrical,2026-07-20,2026-07-23,11100.0,Closed,High
+160,160,AC Repair,2026-07-20,2026-07-28,11500.0,Closed,Low
+160,160,Electrical,2026-07-20,2026-07-28,800.0,Closed,High
+160,160,Electrical,2026-07-20,2026-07-25,3800.0,Closed,Medium
+162,162,AC Repair,2026-07-20,2026-08-02,2400.0,Closed,Medium
+163,163,Carpentry,2026-07-20,2026-07-21,9000.0,Closed,High
+165,165,Plumbing,2026-07-20,2026-07-23,12400.0,Closed,Medium
+172,172,AC Repair,2026-07-20,2026-07-31,7100.0,Closed,Low
+172,172,Carpentry,2026-07-20,2026-07-21,8100.0,Closed,Medium
+173,173,Electrical,2026-07-20,2026-07-28,5500.0,Closed,Medium
+175,175,AC Repair,2026-07-20,2026-07-29,11400.0,Closed,High
+176,176,Painting,2026-07-20,2026-07-27,800.0,Closed,High
+176,176,Electrical,2026-07-20,2026-07-21,3600.0,Closed,High
+177,177,Carpentry,2026-07-20,2026-07-27,7800.0,Closed,High
+179,179,AC Repair,2026-07-20,2026-07-31,10800.0,Closed,High
+180,180,Painting,2026-07-20,,13200.0,Open,Medium
+181,181,Carpentry,2026-07-20,,9500.0,Open,Low
+181,181,Plumbing,2026-07-20,2026-07-25,10100.0,Closed,Low
+183,183,Plumbing,2026-07-20,2026-07-27,1200.0,Closed,High
+184,184,Painting,2026-07-20,,6900.0,In Progress,High
+185,185,Carpentry,2026-07-20,2026-07-28,4200.0,Closed,Low
+185,185,Electrical,2026-07-20,,3500.0,In Progress,Low
+186,186,Plumbing,2026-07-20,2026-07-25,4900.0,Closed,Low
+187,187,Plumbing,2026-07-20,2026-07-21,10100.0,Closed,Medium
+187,187,Carpentry,2026-07-20,2026-07-21,9300.0,Closed,High
+188,188,Painting,2026-07-20,2026-07-31,12500.0,Closed,High
+191,191,Carpentry,2026-07-20,2026-07-30,10900.0,Closed,High
+192,192,AC Repair,2026-07-20,2026-07-30,2200.0,Closed,High
+195,195,Painting,2026-07-20,2026-07-25,3400.0,Closed,High
+195,195,AC Repair,2026-07-20,,12600.0,Open,High
+195,195,AC Repair,2026-07-20,2026-07-28,10700.0,Closed,Medium
+196,196,Electrical,2026-07-20,,1100.0,In Progress,Medium
+197,197,Electrical,2026-07-20,2026-07-27,10500.0,Closed,Medium
+198,198,AC Repair,2026-07-20,2026-07-31,3900.0,Closed,High
+199,199,Plumbing,2026-07-20,,13600.0,Open,Low
+199,199,Painting,2026-07-20,2026-07-29,2700.0,Closed,High
+204,204,Carpentry,2026-07-20,2026-07-21,1600.0,Closed,Low
+206,206,Plumbing,2026-07-20,2026-07-27,13600.0,Closed,Low
+208,208,Electrical,2026-07-20,2026-07-27,7100.0,Closed,Medium
+208,208,AC Repair,2026-07-20,2026-07-31,7200.0,Closed,High
+209,209,Electrical,2026-07-20,2026-07-25,13200.0,Closed,Medium
+210,210,AC Repair,2026-07-20,2026-07-25,12100.0,Closed,Medium
+210,210,Painting,2026-07-20,2026-07-31,11200.0,Closed,High
+211,211,Plumbing,2026-07-20,2026-07-23,600.0,Closed,High
+211,211,Electrical,2026-07-20,,5300.0,In Progress,Medium
+212,212,Carpentry,2026-07-20,2026-07-29,4400.0,Closed,Low
+213,213,Plumbing,2026-07-20,2026-07-24,5900.0,Closed,Medium
+213,213,Electrical,2026-07-20,2026-07-29,2200.0,Closed,Medium
+214,214,Painting,2026-07-20,2026-07-29,4400.0,Closed,Medium
+214,214,Painting,2026-07-20,2026-07-28,12100.0,Closed,Low
+214,214,Electrical,2026-07-20,2026-07-29,2100.0,Closed,Low
+215,215,Plumbing,2026-07-20,2026-07-25,14700.0,Closed,High
+215,215,Plumbing,2026-07-20,2026-07-22,6500.0,Closed,Low
+216,216,Painting,2026-07-20,2026-07-23,12100.0,Closed,Low
+218,218,Painting,2026-07-20,2026-07-25,3100.0,Closed,Medium
+218,218,AC Repair,2026-07-20,2026-07-28,9400.0,Closed,Low
+219,219,Electrical,2026-07-20,2026-07-30,7500.0,Closed,Medium
+219,219,Plumbing,2026-07-20,2026-07-23,13400.0,Closed,Medium
+221,221,Plumbing,2026-07-20,2026-07-28,1400.0,Closed,Low
+222,222,AC Repair,2026-07-20,2026-07-28,700.0,Closed,Low
+224,224,Carpentry,2026-07-20,2026-07-26,11600.0,Closed,Low
+225,225,Carpentry,2026-07-20,,3700.0,Open,Low
+227,227,AC Repair,2026-07-20,2026-07-27,8000.0,Closed,Low
+229,229,Carpentry,2026-07-20,,1900.0,Open,Low
+229,229,Electrical,2026-07-20,2026-07-28,7500.0,Closed,Low
+229,229,Painting,2026-07-20,2026-07-29,2700.0,Closed,Low
+230,230,Carpentry,2026-07-20,,1300.0,In Progress,Low
+230,230,Electrical,2026-07-20,2026-07-27,7800.0,Closed,Medium
+231,231,Painting,2026-07-20,2026-07-22,13100.0,Closed,High
+233,233,Painting,2026-07-20,2026-07-26,5100.0,Closed,Medium
+234,234,AC Repair,2026-07-20,2026-07-26,1200.0,Closed,High
+235,235,Carpentry,2026-07-20,2026-07-24,9800.0,Closed,Medium
+235,235,Electrical,2026-07-20,2026-07-24,1600.0,Closed,Medium
+242,242,Carpentry,2026-07-20,2026-07-26,7000.0,Closed,Medium
+242,242,Painting,2026-07-20,2026-07-26,5100.0,Closed,Medium
+242,242,Plumbing,2026-07-20,2026-07-22,2000.0,Closed,Medium
+243,243,Plumbing,2026-07-20,2026-07-22,8600.0,Closed,High
+243,243,Plumbing,2026-07-20,2026-07-23,12000.0,Closed,Low
+246,246,AC Repair,2026-07-20,2026-07-26,13400.0,Closed,Low
+247,247,Electrical,2026-07-20,,10000.0,Open,Medium
+249,249,AC Repair,2026-07-20,2026-07-27,5800.0,Closed,High
+249,249,Electrical,2026-07-20,2026-07-27,12700.0,Closed,Medium
+250,250,Carpentry,2026-07-20,2026-07-26,11600.0,Closed,Low
+250,250,Painting,2026-07-20,,10900.0,In Progress,Medium
+250,250,Painting,2026-07-20,,2200.0,In Progress,Low
+252,252,Electrical,2026-07-20,,500.0,In Progress,Medium
+252,252,AC Repair,2026-07-20,2026-07-28,8400.0,Closed,Medium
+257,257,Plumbing,2026-07-20,2026-07-21,1200.0,Closed,High
+258,258,Painting,2026-07-20,2026-07-25,2500.0,Closed,Low
+258,258,Painting,2026-07-20,2026-07-27,2100.0,Closed,Low
+259,259,Electrical,2026-07-20,2026-07-28,3200.0,Closed,Medium
+259,259,Electrical,2026-07-20,2026-07-28,7100.0,Closed,High
+259,259,AC Repair,2026-07-20,,2100.0,Open,Medium
+261,261,Plumbing,2026-07-20,,13900.0,In Progress,Low
+263,263,Carpentry,2026-07-20,2026-07-25,2300.0,Closed,Medium
+263,263,Painting,2026-07-20,2026-07-27,10000.0,Closed,Low
+263,263,Electrical,2026-07-20,2026-07-21,14500.0,Closed,High
+264,264,Carpentry,2026-07-20,2026-07-22,11200.0,Closed,Low
+264,264,Painting,2026-07-20,2026-07-29,12700.0,Closed,Medium
+264,264,Carpentry,2026-07-20,2026-07-25,11800.0,Closed,High
+265,265,Carpentry,2026-07-20,2026-07-27,3000.0,Closed,High
+267,267,Plumbing,2026-07-20,,6100.0,In Progress,Low
+267,267,Carpentry,2026-07-20,2026-07-28,13300.0,Closed,Low
+267,267,Painting,2026-07-20,2026-07-26,6600.0,Closed,Low
+269,269,Electrical,2026-07-20,2026-07-24,4500.0,Closed,Medium
+270,270,AC Repair,2026-07-20,2026-07-30,7100.0,Closed,High
+270,270,Electrical,2026-07-20,2026-07-28,6500.0,Closed,Low
+271,271,Carpentry,2026-07-20,,4800.0,Open,Low
+272,272,Carpentry,2026-07-20,,13000.0,In Progress,Low
+273,273,Carpentry,2026-07-20,,9700.0,Open,High
+274,274,Electrical,2026-07-20,2026-07-29,9600.0,Closed,Medium
+275,275,AC Repair,2026-07-20,2026-07-31,13900.0,Closed,High
+276,276,Electrical,2026-07-20,2026-07-21,7800.0,Closed,Low
+276,276,AC Repair,2026-07-20,,10800.0,In Progress,Medium
+278,278,Carpentry,2026-07-20,2026-07-21,7500.0,Closed,Low
+280,280,Painting,2026-07-20,,10300.0,Open,Low
+281,281,AC Repair,2026-07-20,2026-08-01,13200.0,Closed,Medium
+281,281,Plumbing,2026-07-20,2026-07-24,8100.0,Closed,High
+282,282,Painting,2026-07-20,2026-07-26,2600.0,Closed,Low
+282,282,Plumbing,2026-07-20,2026-07-26,3400.0,Closed,High
+283,283,AC Repair,2026-07-20,,10400.0,Open,High
+285,285,Plumbing,2026-07-20,2026-07-21,10500.0,Closed,Medium
+289,289,Electrical,2026-07-20,2026-07-25,11400.0,Closed,High
+289,289,AC Repair,2026-07-20,2026-07-31,12300.0,Closed,High
+290,290,Carpentry,2026-07-20,2026-07-25,13100.0,Closed,Low
+290,290,Carpentry,2026-07-20,,13000.0,Open,Low
+292,292,Carpentry,2026-07-20,2026-07-25,6100.0,Closed,Low
+293,293,AC Repair,2026-07-20,2026-07-31,10500.0,Closed,High
+294,294,Painting,2026-07-20,,6100.0,Open,Low
+295,295,AC Repair,2026-07-20,2026-08-04,14500.0,Closed,High
+295,295,Plumbing,2026-07-20,2026-07-21,11300.0,Closed,High
+297,297,Carpentry,2026-07-20,,13100.0,Open,Medium
+298,298,Electrical,2026-07-20,,13700.0,In Progress,Low
+299,299,AC Repair,2026-07-20,2026-07-28,11400.0,Closed,Low
+299,299,Carpentry,2026-07-20,2026-07-28,3300.0,Closed,Low
+299,299,Electrical,2026-07-20,2026-07-26,4800.0,Closed,High
+301,301,Plumbing,2026-07-20,2026-07-26,3200.0,Closed,High
+301,301,Carpentry,2026-07-20,2026-07-21,2200.0,Closed,High
+303,303,Painting,2026-07-20,,4500.0,Open,Medium
+304,304,Electrical,2026-07-20,2026-07-24,2800.0,Closed,Medium
+305,305,Plumbing,2026-07-20,2026-07-23,5300.0,Closed,Low
+307,307,Electrical,2026-07-20,2026-07-29,1100.0,Closed,Medium
+308,308,Carpentry,2026-07-20,2026-07-25,1200.0,Closed,Low
+310,310,Carpentry,2026-07-20,2026-07-23,12700.0,Closed,Medium
+311,311,Painting,2026-07-20,2026-07-24,12000.0,Closed,Low
+314,314,AC Repair,2026-07-20,2026-07-23,1600.0,Closed,Low
+314,314,AC Repair,2026-07-20,2026-07-28,8100.0,Closed,High
+315,315,Carpentry,2026-07-20,2026-07-24,1500.0,Closed,Low
+316,316,Electrical,2026-07-20,,6500.0,Open,Low
+317,317,Painting,2026-07-20,2026-07-24,1800.0,Closed,High
+317,317,Electrical,2026-07-20,2026-07-21,10100.0,Closed,Medium
+317,317,AC Repair,2026-07-20,2026-07-29,4800.0,Closed,Low
+319,319,Carpentry,2026-07-20,2026-07-21,7400.0,Closed,Low
+320,320,Plumbing,2026-07-20,2026-07-24,2200.0,Closed,Medium
+320,320,Painting,2026-07-20,2026-07-22,4000.0,Closed,Low
+325,325,Carpentry,2026-07-20,2026-07-28,13800.0,Closed,High
+328,328,Plumbing,2026-07-20,2026-07-25,10400.0,Closed,Medium
+329,329,Painting,2026-07-20,2026-07-27,13800.0,Closed,High
+330,330,Painting,2026-07-20,2026-07-25,4200.0,Closed,Low
+330,330,AC Repair,2026-07-20,2026-08-01,900.0,Closed,Low
+331,331,AC Repair,2026-07-20,2026-07-30,8000.0,Closed,Low
+332,332,Painting,2026-07-20,,7600.0,Open,Medium
+334,334,Electrical,2026-07-20,,5100.0,Open,High
+335,335,Plumbing,2026-07-20,2026-07-23,2900.0,Closed,Low
+336,336,Carpentry,2026-07-20,,600.0,Open,High
+336,336,Electrical,2026-07-20,2026-07-25,10200.0,Closed,High
+337,337,Painting,2026-07-20,2026-07-28,12600.0,Closed,High
+339,339,Carpentry,2026-07-20,2026-07-26,12500.0,Closed,Low
+341,341,Painting,2026-07-20,2026-07-26,9900.0,Closed,High
+342,342,Electrical,2026-07-20,2026-07-21,800.0,Closed,Low
+342,342,AC Repair,2026-07-20,2026-08-04,1000.0,Closed,High
+342,342,Plumbing,2026-07-20,2026-07-28,3100.0,Closed,Medium
+344,344,Carpentry,2026-07-20,2026-07-21,1500.0,Closed,High
+347,347,AC Repair,2026-07-20,2026-07-30,6400.0,Closed,Medium
+350,350,Painting,2026-07-20,2026-07-25,6800.0,Closed,High
+350,350,Painting,2026-07-20,2026-07-28,10300.0,Closed,Low
+350,350,Plumbing,2026-07-20,2026-07-22,9800.0,Closed,Low
+351,351,Plumbing,2026-07-20,,11500.0,In Progress,Low
+353,353,Plumbing,2026-07-20,2026-07-22,10700.0,Closed,High
+353,353,AC Repair,2026-07-20,2026-07-30,14000.0,Closed,High
+356,356,AC Repair,2026-07-20,2026-07-31,11900.0,Closed,Medium
+357,357,Carpentry,2026-07-20,2026-07-24,1800.0,Closed,Medium
+357,357,Painting,2026-07-20,2026-07-24,6200.0,Closed,Low
+357,357,Plumbing,2026-07-20,,7400.0,Open,Low
+359,359,Electrical,2026-07-20,2026-07-22,2500.0,Closed,Medium
+360,360,Carpentry,2026-07-20,2026-08-01,4800.0,Closed,Low
+361,361,Electrical,2026-07-20,2026-07-27,4800.0,Closed,Low
+362,362,AC Repair,2026-07-20,2026-07-27,14400.0,Closed,High
+363,363,Carpentry,2026-07-20,,13200.0,Open,High
+365,365,Plumbing,2026-07-20,,1100.0,In Progress,Low
+366,366,Carpentry,2026-07-20,,6200.0,Open,Low
+370,370,Plumbing,2026-07-20,,4900.0,Open,Low
+372,372,AC Repair,2026-07-20,2026-08-01,3600.0,Closed,Low
+373,373,Carpentry,2026-07-20,2026-07-29,2600.0,Closed,High
+375,375,Electrical,2026-07-20,2026-07-24,9400.0,Closed,Medium
+375,375,Electrical,2026-07-20,2026-07-28,2200.0,Closed,Low
+375,375,Carpentry,2026-07-20,2026-07-21,12900.0,Closed,Low
+376,376,Painting,2026-07-20,,9800.0,Open,High
+377,377,AC Repair,2026-07-20,,10200.0,In Progress,Medium
+379,379,Plumbing,2026-07-20,,3400.0,Open,Low
+381,381,Painting,2026-07-20,2026-07-27,14300.0,Closed,Medium
+381,381,Electrical,2026-07-20,2026-07-27,10200.0,Closed,High
+382,382,Plumbing,2026-07-20,2026-07-22,4600.0,Closed,High
+382,382,Electrical,2026-07-20,2026-07-25,5100.0,Closed,Medium
+386,386,AC Repair,2026-07-20,,9400.0,Open,Medium
+387,387,Carpentry,2026-07-20,2026-08-01,2700.0,Closed,Low
+387,387,AC Repair,2026-07-20,2026-08-03,12200.0,Closed,Medium
+388,388,Electrical,2026-07-20,,600.0,In Progress,High
+390,390,Electrical,2026-07-20,2026-07-22,10800.0,Closed,Low
+391,391,Painting,2026-07-20,2026-07-22,4500.0,Closed,Medium
+394,394,Electrical,2026-07-20,2026-07-29,10400.0,Closed,Medium
+394,394,Painting,2026-07-20,2026-07-29,7200.0,Closed,Medium
+397,397,AC Repair,2026-07-20,2026-07-29,7600.0,Closed,High
+397,397,Electrical,2026-07-20,2026-07-27,9900.0,Closed,High
+399,399,AC Repair,2026-07-20,,13000.0,Open,High
+400,400,Carpentry,2026-07-20,2026-07-24,3300.0,Closed,Low
+400,400,Plumbing,2026-07-20,2026-07-28,11000.0,Closed,High
+401,401,Carpentry,2026-07-20,,9700.0,In Progress,Low
+402,402,Carpentry,2026-07-20,2026-07-26,6400.0,Closed,Low
+404,404,Electrical,2026-07-20,2026-07-26,13600.0,Closed,Low
+405,405,AC Repair,2026-07-20,2026-08-05,8400.0,Closed,Low
+405,405,Painting,2026-07-20,2026-07-22,10000.0,Closed,High
+406,406,AC Repair,2026-07-20,2026-07-29,6200.0,Closed,Low
+407,407,AC Repair,2026-07-20,2026-07-30,2400.0,Closed,Low
+409,409,Carpentry,2026-07-20,2026-07-21,1800.0,Closed,Medium
+409,409,Carpentry,2026-07-20,2026-07-23,700.0,Closed,High
+409,409,Carpentry,2026-07-20,2026-07-29,10400.0,Closed,Low
+410,410,Electrical,2026-07-20,2026-07-29,7000.0,Closed,High
+410,410,Carpentry,2026-07-20,2026-07-23,14300.0,Closed,Low
+411,411,Electrical,2026-07-20,,11200.0,In Progress,Medium
+411,411,AC Repair,2026-07-20,,1100.0,Open,Medium
+412,412,Electrical,2026-07-20,2026-07-24,1400.0,Closed,Medium
+412,412,Electrical,2026-07-20,,1100.0,Open,High
+412,412,Carpentry,2026-07-20,2026-07-26,13700.0,Closed,Medium
+413,413,Painting,2026-07-20,2026-07-23,7300.0,Closed,Medium
+414,414,Plumbing,2026-07-20,2026-07-21,1100.0,Closed,Low
+414,414,AC Repair,2026-07-20,2026-07-28,2000.0,Closed,Low
+415,415,AC Repair,2026-07-20,2026-08-01,12600.0,Closed,Medium
+416,416,Carpentry,2026-07-20,,8400.0,Open,High
+417,417,Painting,2026-07-20,2026-08-01,10000.0,Closed,Medium
+419,419,Carpentry,2026-07-20,2026-07-23,10000.0,Closed,High
+420,420,Carpentry,2026-07-20,2026-07-24,4100.0,Closed,High
+421,421,Carpentry,2026-07-20,,6400.0,Open,Medium
+422,422,Painting,2026-07-20,2026-07-30,12000.0,Closed,Low
+423,423,Plumbing,2026-07-20,,7800.0,Open,High
+424,424,Painting,2026-07-20,2026-07-26,2900.0,Closed,High
+427,427,Carpentry,2026-07-20,2026-07-25,9800.0,Closed,High
+428,428,Electrical,2026-07-20,2026-07-21,3200.0,Closed,Medium
+428,428,Carpentry,2026-07-20,2026-07-30,10900.0,Closed,High
+428,428,Electrical,2026-07-20,2026-07-26,6500.0,Closed,Medium
+431,431,Plumbing,2026-07-20,2026-08-01,7500.0,Closed,Medium
+432,432,Painting,2026-07-20,2026-07-26,3600.0,Closed,High
+437,437,Painting,2026-07-20,2026-07-27,800.0,Closed,High
+437,437,Electrical,2026-07-20,,8800.0,Open,High
+438,438,Electrical,2026-07-20,2026-07-26,9600.0,Closed,High
+439,439,Carpentry,2026-07-20,2026-07-21,2600.0,Closed,High
+440,440,AC Repair,2026-07-20,,13900.0,Open,Low
+440,440,Painting,2026-07-20,2026-07-24,9200.0,Closed,Low
+440,440,Plumbing,2026-07-20,,13200.0,Open,Low
+442,442,AC Repair,2026-07-20,,14200.0,Open,High
+442,442,Painting,2026-07-20,2026-07-25,9300.0,Closed,Medium
+443,443,Painting,2026-07-20,2026-07-25,3000.0,Closed,Medium
+443,443,Carpentry,2026-07-20,2026-07-23,2600.0,Closed,Low
+443,443,Electrical,2026-07-20,2026-07-25,9500.0,Closed,Low
+444,444,AC Repair,2026-07-20,2026-08-03,2900.0,Closed,Low
+444,444,AC Repair,2026-07-20,2026-07-30,13900.0,Closed,Low
+444,444,Carpentry,2026-07-20,,1500.0,In Progress,Medium
+445,445,Painting,2026-07-20,2026-07-21,2400.0,Closed,High
+445,445,Electrical,2026-07-20,,8100.0,In Progress,Low
+446,446,Painting,2026-07-20,,12500.0,Open,Low
+446,446,Plumbing,2026-07-20,2026-07-24,3100.0,Closed,Low
+448,448,Carpentry,2026-07-20,2026-07-21,1100.0,Closed,Low
+450,450,Carpentry,2026-07-20,2026-07-23,11400.0,Closed,High
+450,450,Painting,2026-07-20,2026-07-31,10100.0,Closed,Low
+451,451,Carpentry,2026-07-20,,12500.0,Open,Low
+454,454,Painting,2026-07-20,2026-07-29,8100.0,Closed,Medium
+455,455,Plumbing,2026-07-20,2026-07-21,10600.0,Closed,Medium
+455,455,Electrical,2026-07-20,,14100.0,In Progress,Medium
+457,457,Painting,2026-07-20,2026-07-24,5600.0,Closed,Low
+458,458,Carpentry,2026-07-20,2026-07-24,1900.0,Closed,High
+459,459,AC Repair,2026-07-20,,7400.0,In Progress,High
+459,459,Plumbing,2026-07-20,2026-07-23,4600.0,Closed,Low
+460,460,Painting,2026-07-20,,4200.0,Open,High
+464,464,Plumbing,2026-07-20,2026-07-27,8900.0,Closed,High
+464,464,Carpentry,2026-07-20,2026-07-25,600.0,Closed,Low
+465,465,Electrical,2026-07-20,2026-07-26,10500.0,Closed,Medium
+467,467,Painting,2026-07-20,,5800.0,In Progress,High
+468,468,Painting,2026-07-20,,9900.0,In Progress,Medium
+468,468,AC Repair,2026-07-20,,12900.0,In Progress,Medium
+469,469,Carpentry,2026-07-20,,5800.0,In Progress,Medium
+470,470,Painting,2026-07-20,,11400.0,In Progress,Medium
+472,472,Carpentry,2026-07-20,2026-07-27,11900.0,Closed,Medium
+474,474,Electrical,2026-07-20,2026-07-31,5900.0,Closed,Low
+474,474,Painting,2026-07-20,2026-07-28,4200.0,Closed,Medium
+475,475,Carpentry,2026-07-20,,5500.0,In Progress,Low
+476,476,Painting,2026-07-20,,11200.0,Open,Low
+477,477,Plumbing,2026-07-20,2026-07-21,11300.0,Closed,Medium
+478,478,Electrical,2026-07-20,2026-07-21,2000.0,Closed,Low
+479,479,Painting,2026-07-20,2026-07-26,11900.0,Closed,Low
+481,481,Carpentry,2026-07-20,2026-07-21,10600.0,Closed,Low
+481,481,Plumbing,2026-07-20,,2800.0,In Progress,Low
+481,481,Plumbing,2026-07-20,2026-07-29,12200.0,Closed,High
+482,482,Painting,2026-07-20,,13900.0,Open,Medium
+482,482,Plumbing,2026-07-20,,1400.0,Open,High
+487,487,AC Repair,2026-07-20,2026-07-27,1700.0,Closed,High
+487,487,Painting,2026-07-20,,14000.0,Open,Medium
+488,488,Carpentry,2026-07-20,2026-07-24,10000.0,Closed,Medium
+490,490,Carpentry,2026-07-20,,1300.0,Open,High
+491,491,Painting,2026-07-20,,6900.0,In Progress,High
+492,492,Carpentry,2026-07-20,2026-07-30,4600.0,Closed,High
+493,493,Carpentry,2026-07-20,,7900.0,Open,Low
+494,494,Electrical,2026-07-20,,9400.0,In Progress,Low
+495,495,Plumbing,2026-07-20,2026-07-23,5700.0,Closed,Low
+495,495,Plumbing,2026-07-20,2026-07-22,14600.0,Closed,High
+495,495,AC Repair,2026-07-20,,11800.0,Open,Medium
+498,498,Painting,2026-07-20,2026-07-27,6400.0,Closed,High
+500,500,Carpentry,2026-07-20,,700.0,In Progress,Low
+500,500,Plumbing,2026-07-20,2026-07-26,13800.0,Closed,Low
+501,501,AC Repair,2026-07-20,,11000.0,In Progress,Low
+502,502,Carpentry,2026-07-20,,5500.0,Open,Medium
+503,503,Electrical,2026-07-20,2026-07-31,9300.0,Closed,High
+504,504,Painting,2026-07-20,2026-07-26,14000.0,Closed,Low
+505,505,Plumbing,2026-07-20,2026-07-26,4300.0,Closed,Medium
+506,506,Carpentry,2026-07-20,2026-07-24,2000.0,Closed,High
+509,509,Carpentry,2026-07-20,,4800.0,Open,High
+513,513,Carpentry,2026-07-20,2026-07-21,14400.0,Closed,Low
+513,513,Carpentry,2026-07-20,2026-07-26,4100.0,Closed,Medium
+514,514,Painting,2026-07-20,,8700.0,Open,High
+521,521,AC Repair,2026-07-20,,14400.0,Open,Medium
+524,524,Painting,2026-07-20,2026-07-31,13500.0,Closed,High
+526,526,Painting,2026-07-20,2026-07-27,2200.0,Closed,High
+527,527,Painting,2026-07-20,,9700.0,Open,High
+527,527,Electrical,2026-07-20,2026-07-29,12100.0,Closed,Medium
+529,529,AC Repair,2026-07-20,2026-07-31,8000.0,Closed,High
+530,530,AC Repair,2026-07-20,,4100.0,In Progress,High
+531,531,Painting,2026-07-20,,10300.0,Open,Medium
+531,531,Plumbing,2026-07-20,,8500.0,Open,High
+532,532,Painting,2026-07-20,,5100.0,Open,High
+535,535,Carpentry,2026-07-20,2026-07-23,4400.0,Closed,Low
+537,537,Electrical,2026-07-20,2026-07-22,7700.0,Closed,High
+538,538,Electrical,2026-07-20,,11200.0,Open,Medium
+540,540,Electrical,2026-07-20,2026-07-22,3800.0,Closed,High
+540,540,Carpentry,2026-07-20,,5700.0,In Progress,High
+541,541,Plumbing,2026-07-20,2026-07-23,13800.0,Closed,Low
+541,541,Painting,2026-07-20,2026-07-30,9400.0,Closed,Low
+542,542,Plumbing,2026-07-20,2026-07-22,12800.0,Closed,Medium
+542,542,Carpentry,2026-07-20,2026-07-22,5100.0,Closed,Low
+543,543,AC Repair,2026-07-20,,7600.0,In Progress,Low
+545,545,AC Repair,2026-07-20,,6300.0,Open,Low
+546,546,Electrical,2026-07-20,2026-07-31,1300.0,Closed,Medium
+546,546,Painting,2026-07-20,,14100.0,Open,High
+549,549,Carpentry,2026-07-20,2026-07-27,5500.0,Closed,Low
+549,549,Electrical,2026-07-20,,7100.0,Open,High
+550,550,Carpentry,2026-07-20,2026-07-25,7200.0,Closed,Low
+551,551,Plumbing,2026-07-20,2026-07-21,700.0,Closed,High
+551,551,Painting,2026-07-20,2026-07-25,8900.0,Closed,Medium
+552,552,AC Repair,2026-07-20,2026-07-31,9400.0,Closed,Medium
+553,553,Electrical,2026-07-20,2026-07-27,8500.0,Closed,High
+553,553,AC Repair,2026-07-20,2026-07-29,7300.0,Closed,Low
+554,554,AC Repair,2026-07-20,,5800.0,Open,Medium
+558,558,Painting,2026-07-20,,3600.0,Open,Low
+559,559,AC Repair,2026-07-20,2026-07-23,5800.0,Closed,Medium
+559,559,AC Repair,2026-07-20,,7000.0,In Progress,Low
+560,560,Electrical,2026-07-20,2026-07-21,14700.0,Closed,Low
+560,560,Electrical,2026-07-20,2026-07-23,12300.0,Closed,Low
+560,560,AC Repair,2026-07-20,2026-08-03,12200.0,Closed,Low
+561,561,Painting,2026-07-20,2026-07-25,12900.0,Closed,High
+563,563,Electrical,2026-07-20,2026-07-25,12100.0,Closed,Low
+565,565,Electrical,2026-07-20,2026-07-26,7400.0,Closed,High
+566,566,Electrical,2026-07-20,2026-07-21,6600.0,Closed,High
+567,567,Carpentry,2026-07-20,2026-07-23,8200.0,Closed,Medium
+569,569,Painting,2026-07-20,2026-07-27,4900.0,Closed,Low
+570,570,Carpentry,2026-07-20,2026-07-27,1200.0,Closed,High
+571,571,Electrical,2026-07-20,2026-07-26,1400.0,Closed,Medium
+572,572,Painting,2026-07-20,,12700.0,Open,High
+572,572,Painting,2026-07-20,2026-07-29,11300.0,Closed,Medium
+572,572,AC Repair,2026-07-20,2026-07-31,5700.0,Closed,Low
+573,573,AC Repair,2026-07-20,2026-07-31,5500.0,Closed,Medium
+576,576,Plumbing,2026-07-20,2026-07-21,5600.0,Closed,Low
+578,578,Carpentry,2026-07-20,2026-07-26,3400.0,Closed,Low
+580,580,Carpentry,2026-07-20,2026-07-22,3000.0,Closed,Medium
+580,580,AC Repair,2026-07-20,2026-08-02,5200.0,Closed,Low
+580,580,Painting,2026-07-20,2026-07-23,11700.0,Closed,Medium
+581,581,Plumbing,2026-07-20,2026-07-25,6000.0,Closed,Medium
+581,581,Painting,2026-07-20,2026-07-29,9700.0,Closed,High
+583,583,Electrical,2026-07-20,2026-07-25,9800.0,Closed,Medium
+584,584,Painting,2026-07-20,,9700.0,In Progress,Low
+585,585,Painting,2026-07-20,,12800.0,In Progress,High
+585,585,Plumbing,2026-07-20,2026-07-21,2800.0,Closed,High
+586,586,AC Repair,2026-07-20,,5100.0,In Progress,Medium
+588,588,AC Repair,2026-07-20,2026-07-28,9300.0,Closed,Medium
+588,588,AC Repair,2026-07-20,2026-07-31,13400.0,Closed,Medium
+590,590,Carpentry,2026-07-20,2026-07-25,8100.0,Closed,Medium
+593,593,Painting,2026-07-20,2026-07-21,2900.0,Closed,High
+594,594,Electrical,2026-07-20,2026-07-27,11100.0,Closed,Low
+595,595,AC Repair,2026-07-20,,14100.0,Open,Low
+596,596,Plumbing,2026-07-20,2026-07-23,3600.0,Closed,Medium
+598,598,Plumbing,2026-07-20,2026-07-25,1900.0,Closed,Medium
+600,600,Carpentry,2026-07-20,2026-07-22,1300.0,Closed,Medium
+601,601,Carpentry,2026-07-20,2026-07-25,11600.0,Closed,High
+602,602,Plumbing,2026-07-20,2026-07-24,4300.0,Closed,High
+604,604,Plumbing,2026-07-20,,10000.0,In Progress,Medium
+605,605,AC Repair,2026-07-20,,3800.0,In Progress,Low
+607,607,AC Repair,2026-07-20,,6900.0,In Progress,High
+607,607,Electrical,2026-07-20,2026-07-29,8100.0,Closed,High
+607,607,Plumbing,2026-07-20,2026-07-22,1000.0,Closed,Medium
+608,608,AC Repair,2026-07-20,2026-07-26,13000.0,Closed,Medium
+610,610,Carpentry,2026-07-20,2026-07-26,14100.0,Closed,Low
+614,614,Painting,2026-07-20,,2500.0,Open,Low
+616,616,Carpentry,2026-07-20,2026-07-28,3100.0,Closed,Low
+617,617,Painting,2026-07-20,2026-07-28,9700.0,Closed,Low
+619,619,Carpentry,2026-07-20,,6800.0,In Progress,Low
+620,620,Carpentry,2026-07-20,2026-07-23,5000.0,Closed,Medium
+623,623,Painting,2026-07-20,2026-07-30,8300.0,Closed,High
+624,624,Painting,2026-07-20,2026-07-24,5000.0,Closed,Medium
+627,627,AC Repair,2026-07-20,,2800.0,Open,High
+627,627,Plumbing,2026-07-20,2026-07-22,8100.0,Closed,High
+627,627,AC Repair,2026-07-20,,4700.0,Open,Low
+628,628,Plumbing,2026-07-20,2026-07-25,10500.0,Closed,Medium
+630,630,Painting,2026-07-20,2026-07-25,4800.0,Closed,Medium
+633,633,AC Repair,2026-07-20,,9200.0,Open,High
+634,634,Carpentry,2026-07-20,2026-07-27,5900.0,Closed,Medium
+635,635,Carpentry,2026-07-20,,6800.0,In Progress,High
+637,637,Electrical,2026-07-20,,10900.0,Open,Low
+637,637,Painting,2026-07-20,,12500.0,Open,High
+637,637,AC Repair,2026-07-20,2026-07-30,1600.0,Closed,Low
+638,638,Electrical,2026-07-20,,8000.0,Open,Low
+639,639,AC Repair,2026-07-20,2026-07-27,4600.0,Closed,Low
+640,640,Carpentry,2026-07-20,2026-07-21,12200.0,Closed,Medium
